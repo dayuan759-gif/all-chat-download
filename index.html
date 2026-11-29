@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d16">
+<title>All Chat - 官方客户端下载</title>
+<meta name="description" content="All Chat 官方下载页面，连接好友，畅快聊天，支持语音、视频和群聊。">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#100e13;color:#fff;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+header{
+ padding:20px 7%;display:flex;align-items:center;
+ justify-content:space-between;border-bottom:1px solid #302638;
+}
+.logo{font-size:25px;font-weight:800;color:#d94de4}
+.logo span{color:white}
+header a{color:#ddd;text-decoration:none}
+main{max-width:1050px;margin:auto;padding:65px 22px}
+.hero{text-align:center;padding:35px 0 55px}
+.app-icon{
+ width:90px;height:90px;margin:auto auto 22px;border-radius:25px;
+ display:grid;place-items:center;
+ background:linear-gradient(135deg,#9147ed,#e13fd0);
+ font-size:43px;font-weight:900;box-shadow:0 12px 40px #9c36d755;
+}
+h1{font-size:48px;margin:10px 0}
+.subtitle{color:#bcb1c3;font-size:18px;line-height:1.8}
+.tag{display:inline-block;background:#2b1c32;color:#e879ed;
+ padding:8px 15px;border-radius:30px;margin-top:12px}
+.downloads{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:18px;max-width:650px;margin:35px auto;
+}
+.download{
+ display:block;text-decoration:none;text-align:center;
+ padding:20px;border-radius:17px;background:#28202e;
+ border:1px solid #55405e;color:white;
+}
+.download strong{display:block;font-size:19px;margin-bottom:7px}
+.download small{color:#c0b4c6}
+.download:hover{border-color:#db55e5;background:#35243d}
+.notice{font-size:13px;color:#a99cac;line-height:1.7}
+.features{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:16px;margin-top:55px;
+}
+.feature{
+ background:#201a25;border:1px solid #34283a;
+ padding:25px;border-radius:17px;text-align:center;
+}
+.feature .emoji{font-size:30px}
+.feature h3{margin:12px 0 8px}
+.feature p{color:#b8aebb;font-size:14px;line-height:1.7}
+footer{
+ text-align:center;padding:30px 15px;color:#968a9c;
+ border-top:1px solid #302638;font-size:13px;
+}
+footer a{color:#c98bda;margin:0 8px}
+@media(max-width:650px){
+ h1{font-size:36px}
+ .downloads{grid-template-columns:1fr}
+ .features{grid-template-columns:1fr}
+ main{padding-top:35px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">All <span>Chat</span></div>
+ <a href="#downloads">下载应用 ↓</a>
+</header>
+
+<main>
+ <section class="hero">
+  <div class="app-icon">A</div>
+  <h1>All Chat</h1>
+  <p class="subtitle">
+   让每一次联系都更简单。<br>
+   与朋友聊天、语音通话、视频通话和群聊。
+  </p>
+  <span class="tag">官方客户端下载中心</span>
+
+  <div class="downloads" id="downloads">
+   <a class="download" href="#ios-info">
+    <strong> iPhone 下载</strong>
+    <small>App Store / TestFlight</small>
+   </a>
+   <a class="download" href="#android-info">
+    <strong>Android 下载</strong>
+    <small>官方 APK 安装包</small>
+   </a>
+  </div>
+  <p class="notice">
+   下载入口正在准备中。正式发布后将在此页面提供真实安装链接。
+  </p>
+ </section>
+
+ <section class="features">
+  <div class="feature">
+   <div class="emoji">💬</div>
+   <h3>即时聊天</h3>
+   <p>与好友发送和接收消息。</p>
+  </div>
+  <div class="feature">
+   <div class="emoji">📞</div>
+   <h3>语音与视频</h3>
+   <p>与好友进行语音和视频通话。</p>
+  </div>
+  <div class="feature">
+   <div class="emoji">👥</div>
+   <h3>群组交流</h3>
+   <p>创建群组，与多人一起聊天。</p>
+  </div>
+ </section>
+
+ <section id="ios-info" class="feature" style="margin-top:35px">
+  <h3>iPhone 版本</h3>
+  <p>正式 App Store 或 TestFlight 链接发布后，将在这里开放安装。</p>
+ </section>
+
+ <section id="android-info" class="feature" style="margin-top:18px">
+  <h3>Android 版本</h3>
+  <p>Android APK 安装包准备完成后，将在这里开放下载。</p>
+ </section>
+</main>
+
+<footer>
+ <p>© 2026 All Chat. All rights reserved.</p>
+ <p>
+  <a href="#downloads">客户端下载</a>
+  <a href="mailto:support@allchat.example">联系我们</a>
+ </p>
+</footer>
+</body>
+</html>
